@@ -46,7 +46,7 @@ export const createProduct = async (req, res) => {
 
     const product = new Product(data);
     await product.save();
-
+    
     res.status(201).json(product);
   } catch (error) {
     if (error.name == "ValidationError") {
